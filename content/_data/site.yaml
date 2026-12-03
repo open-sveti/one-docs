@@ -1,4 +1,5 @@
 base: https://buildawesome.one
+favicon: https://starter.buildawesome.one/favicon.ico
 title: 11ty / Build Awesome One
 brand: <big class="mark-brand">➀ne</big>
 header_links:
