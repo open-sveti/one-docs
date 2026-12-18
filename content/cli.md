@@ -13,17 +13,8 @@ bricks:
     wrap: ["```json\n", "\n```"]
 ---
 
-### Find and kill 11ty processes
+### Find and kill hanging 11ty processes <sub style>(and others)</sub>
 
 ```sh
-ps aux | grep eleventy
-pkill -f eleventy
-```
-
-You can even combine it with other processes hanging around:
-
-```sh
-ps aux | grep -E 'eleventy|tailwind|.bin/serve'
-pkill -f tailwind
-pkill -f .bin/serve
+P='buildawesome|eleventy|tailwind|\.bin/serve' && pgrep -fl "$P" && read -r _ && pkill -f "$P"
 ```
