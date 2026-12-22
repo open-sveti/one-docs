@@ -7,7 +7,7 @@ header_links:
     title: <i class="fa-brands fa-github fa-lg"></i>
   - url: https://bsky.app/hashtag/BuildAwesomeOne?author=sveti.foundation
     title: <i class="fa-brands fa-bluesky"></i>
-  - url: https://mastodon.social/@sveti/tagged/BuildAwesomeOne?boosts=1&replies=1
+  - url: https://mastodon.social/@sveti/tagged/BuildAwesomeOne
     title: <i class="fa-brands fa-mastodon fa-lg"></i>
   - url: https://blades.dev/
     title: <i class="dark-auto">🥷</i>
