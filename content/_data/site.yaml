@@ -5,7 +5,7 @@ brand: <big class="mark-brand">➀ne</big>
 header_links:
   - url: https://github.com/open-sveti/one
     title: <i class="fa-brands fa-github fa-lg"></i>
-  - url: https://bsky.app/hashtag/BuildAwesomeOne?author=sveti.foundation
+  - url: https://bsky.app/hashtag/BuildAwesomeOne?author=open-sveti.org
     title: <i class="fa-brands fa-bluesky"></i>
   - url: https://mastodon.social/@sveti/tagged/BuildAwesomeOne
     title: <i class="fa-brands fa-mastodon fa-lg"></i>
