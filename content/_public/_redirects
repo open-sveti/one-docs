@@ -1,8 +1,2 @@
-# A-Z
-https://buildawesome.one/base/     	 /config/               	 301
-https://buildawesome.one/scripts/  	 /cli/                  	 301
-https://buildawesome.one/templates/	 /tpl/                  	 301
-
-# * => *
-https://buildawesome.one/features/*	 /plugin/features/:splat	 301
-https://buildawesome.one/filters/* 	 /plugin/filters/:splat 	 301
+https://buildawesome.one/awesome/	 https://digi.wiki/buildawesome/    	 301
+https://buildawesome.one/tpl/    	 https://digi.wiki/buildawesome/tpl/	 301

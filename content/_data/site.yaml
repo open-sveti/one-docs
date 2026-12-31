@@ -1,7 +1,7 @@
 base: https://buildawesome.one
 favicon: https://starter.buildawesome.one/favicon.ico
 title: 11ty / Build Awesome One
-brand: <big class="mark-brand">➀ne</big>
+brand: <big class="mark-brand">⓵ne</big>
 header_links:
   - url: https://github.com/open-sveti/one
     title: <i class="fa-brands fa-github fa-lg"></i>
@@ -9,8 +9,8 @@ header_links:
     title: <i class="fa-brands fa-bluesky"></i>
   - url: https://mastodon.social/@sveti/tagged/BuildAwesomeOne
     title: <i class="fa-brands fa-mastodon fa-lg"></i>
-  - url: https://blades.dev/
-    title: <i class="dark-auto">🥷</i>
+  - url: https://build.awesome.me/authors/open-sveti/
+    title: <i class="fa-brands fa-build-awesome"></i>
   - url: https://github.com/open-sveti/one-docs/tree/main/content
     title: <i class="fa-solid fa-laptop-code faded"></i>
 footer_contents:

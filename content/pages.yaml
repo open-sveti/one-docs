@@ -148,6 +148,21 @@
   eleventyNavigation: { key: More }
 - permalink: false
   eleventyNavigation:
+    parent: More
     key: Examples ↗
     url: https://examples.buildawesome.one/
-    order: 4
+- permalink: false
+  eleventyNavigation:
+    parent: More
+    key: Blades CSS ↗
+    url: https://blades.dev/
+- permalink: false
+  eleventyNavigation:
+    parent: Blades CSS ↗
+    key: <span>Reusable templates</span>
+    url: https://blades.dev/tpl/
+- permalink: false
+  eleventyNavigation:
+    parent: More
+    key: Awesome list ↗
+    url: https://digi.wiki/buildawesome/
