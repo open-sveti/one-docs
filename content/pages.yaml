@@ -159,10 +159,15 @@
 - permalink: false
   eleventyNavigation:
     parent: Blades CSS ↗
-    key: <span>Reusable templates</span>
+    key: Reusable templates
     url: https://blades.dev/tpl/
 - permalink: false
   eleventyNavigation:
     parent: More
     key: Awesome list ↗
     url: https://digi.wiki/buildawesome/
+- permalink: false
+  eleventyNavigation:
+    parent: Awesome list ↗
+    key: Minimal starters
+    url: https://digi.wiki/buildawesome/min-starters/
